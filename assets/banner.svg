@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 400" role="img" aria-label="Hello World, welcome to my profile">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4B1257"/><stop offset="1" stop-color="#3A0D47"/></linearGradient>
+    <radialGradient id="sun" gradientUnits="userSpaceOnUse" cx="800" cy="0" r="520"><stop offset="0" stop-color="#D0649B"/><stop offset=".3" stop-color="#A814AE"/><stop offset=".62" stop-color="#7A0C9C"/><stop offset="1" stop-color="#34105C"/></radialGradient>
+    <clipPath id="c"><rect width="1600" height="400"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="1600" height="400" fill="url(#bg)"/>
+    <circle cx="800" cy="478" r="476" fill="url(#sun)"/>
+    <g fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="2"><path d="M146 292h44l-46 62h-44z"/><path d="M212 292h44l-46 62h-44z"/><path d="M278 292h44l-46 62h-44z"/><path d="M1278 292h44l46 62h-44z"/><path d="M1344 292h44l46 62h-44z"/><path d="M1410 292h44l46 62h-44z"/></g>
+  </g>
+  <g transform="translate(800 118)"><circle r="61" fill="#241030" stroke="#fff" stroke-width="3"/><g transform="translate(0 4)">
+    <path d="M-34 -8L-31 -40L-10 -27Q0 -30 10 -27L31 -40L34 -8Q38 30 0 32Q-38 30 -34 -8Z" fill="#fff"/>
+    <path d="M-27 -19L-26 -31L-17 -25ZM27 -19L26 -31L17 -25Z" fill="#E59AD8"/>
+    <path d="M-35 -9H35V-4H30Q30 12 17 12Q5 12 4 -2H-4Q-5 12 -17 12Q-30 12 -30 -4H-35Z" fill="#1A0A22"/>
+    <path d="M-24 -3l7 0l-8 9q-2 -4 1 -9zM10 -3l7 0l-8 9q-2 -4 1 -9z" fill="#fff" opacity=".45"/>
+    <path d="M-7 20Q-3 25 0 20Q3 25 7 20" fill="none" stroke="#1A0A22" stroke-width="2.6" stroke-linecap="round"/>
+  </g></g>
+  <g transform="translate(513.9 222) scale(0.76)" fill="none" stroke="#fff" stroke-width="13.5" stroke-linecap="round" stroke-linejoin="round"><path transform="translate(0 0)" d="M0 0V72M44 0V72M0 36H44"/><path transform="translate(70 0)" d="M38 0H0V72H38M0 36H31"/><path transform="translate(134 0)" d="M0 0V72H35"/><path transform="translate(195 0)" d="M0 0V72H35"/><path transform="translate(256 0)" d="M27 0A27 36 0 0 1 27 72A27 36 0 0 1 27 0Z"/><path transform="translate(392 0)" d="M0 0L19 72L39 16L59 72L78 0"/><path transform="translate(496 0)" d="M27 0A27 36 0 0 1 27 72A27 36 0 0 1 27 0Z"/><path transform="translate(576 0)" d="M0 72V0H22A20 20 0 0 1 22 40H0M22 40L42 72"/><path transform="translate(644 0)" d="M0 0V72H35"/><path transform="translate(705 0)" d="M0 0H14A34 36 0 0 1 14 72H0Z"/></g>
+  <g fill="#fff" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif">
+    <text x="800" y="325" font-size="27" letter-spacing="2.5" text-anchor="middle">Welcome to my profile</text>
+    <text x="147" y="255" font-size="23">github.com/pongsakorn-JJ</text>
+    <text x="1200" y="255" font-size="23">pongaskorn6767@gmail.com</text>
+  </g>
+  <g transform="translate(117 247)"><circle r="17" fill="#fff"/><g fill="none" stroke="#4B1257" stroke-width="2"><circle r="9.5"/><ellipse rx="4.2" ry="9.5"/><path d="M-9.5 0H9.5"/></g></g>
+  <g transform="translate(1170 247)"><circle r="17" fill="#fff"/><rect x="-9.5" y="-7" width="19" height="14" rx="2" fill="#4B1257"/><path d="M-8 -5L0 1.5L8 -5" fill="none" stroke="#fff" stroke-width="2"/></g>
+</svg>

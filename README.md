@@ -1,16 +1,22 @@
-## Hi there 👋
+<img src="assets/banner.svg" width="100%" alt="Hello World, welcome to my profile">
 
-<!--
-**pongsakorn-JJ/pongsakorn-jj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img align="right" width="300" src="assets/mascot.svg" alt="A purple cat in sunglasses firing a party popper">
 
-Here are some ideas to get you started:
+## 😎 I'm Pongsakorn!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Student / Full-Stack Developer*
+
+I am a student and Full-Stack Developer who enjoys building web projects from the front end to the back end.
+
+- 🌐 I build for the web with HTML, CSS, JavaScript, React and Node.js.
+- 💻 I also code in Python, Java and C.
+- 💼 Open to internships and job opportunities.
+- 📫 Email me at [pongaskorn6767@gmail.com](mailto:pongaskorn6767@gmail.com).
+
+![Profile views](https://komarev.com/ghpvc/?username=pongsakorn-JJ&label=PROFILE+VIEWS&color=8A0F8F&style=for-the-badge)
+
+---
+
+### 🛠️ Tech Stack
+
+[![Java, C, HTML, CSS, JavaScript, React, Node.js, Python](https://skillicons.dev/icons?i=java,c,html,css,js,react,nodejs,python)](https://skillicons.dev)
