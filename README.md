@@ -1,22 +1,18 @@
-<img src="assets/banner.svg" width="100%" alt="Hello World, welcome to my profile">
+<a href="https://pongsakorn-jj.github.io/"><img src="assets/banner.svg" width="100%" alt="Hello World, welcome to my profile"></a>
 
-<img align="right" width="300" src="assets/mascot.svg" alt="A purple cat in sunglasses firing a party popper">
+<br>
 
-## 😎 I'm Pongsakorn!
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/intro-dark.svg">
+  <img src="assets/intro-light.svg" width="100%" alt="I'm Pongsakorn! Student / Full-Stack Developer. I build for the web with HTML, CSS, JavaScript, React and Node.js. I also code in Python, Java and C. Open to internships and job opportunities.">
+</picture>
 
-*Student / Full-Stack Developer*
-
-I am a student and Full-Stack Developer who enjoys building web projects from the front end to the back end.
-
-- 🌐 I build for the web with HTML, CSS, JavaScript, React and Node.js.
-- 💻 I also code in Python, Java and C.
-- 💼 Open to internships and job opportunities.
-- 📫 Email me at [pongaskorn6767@gmail.com](mailto:pongaskorn6767@gmail.com).
-
-![Profile views](https://komarev.com/ghpvc/?username=pongsakorn-JJ&label=PROFILE+VIEWS&color=8A0F8F&style=for-the-badge)
+[![Email me](https://img.shields.io/badge/Email%20me-262c38?style=for-the-badge&logo=gmail&logoColor=00e5ff)](mailto:pongaskorn6767@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-00e5ff?style=for-the-badge&logo=googlechrome&logoColor=12151b)](https://pongsakorn-jj.github.io/)
+![Profile views](https://komarev.com/ghpvc/?username=pongsakorn-JJ&label=PROFILE+VIEWS&color=00e5ff&style=for-the-badge)
 
 ---
 
 ### 🛠️ Tech Stack
 
-[![Java, C, HTML, CSS, JavaScript, React, Node.js, Python](https://skillicons.dev/icons?i=java,c,html,css,js,react,nodejs,python)](https://skillicons.dev)
+[![Java, C, HTML, CSS, JavaScript, React, Node.js, Python](https://skillicons.dev/icons?i=java,c,html,css,js,react,nodejs,python&theme=dark)](https://skillicons.dev)
